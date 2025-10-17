@@ -74,3 +74,6 @@ invoice = FrozenInvoice(1200, 3)
 print("Баға:", invoice.price)
 print("Саны:", invoice.quantity)
 print("Жалпы:", invoice.total)
+
+
+print("Код сәтті жаңартылды!")
